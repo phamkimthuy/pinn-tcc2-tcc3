@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Nếu sử dụng mã nguồn này, xin trích dẫn như sau."
+title: "Mã nguồn thực nghiệm: Ứng dụng Toán cao cấp 2 và Toán cao cấp 3 trong mạng nơ-ron thông tin vật lý (PINN)"
+type: software
+authors:
+  - family-names: "Phạm"
+    given-names: "Kim Thủy"
+    affiliation: "Trường Đại học Tài nguyên và Môi trường Thành phố Hồ Chí Minh"
+    orcid: "https://orcid.org/0009-0005-4993-0748"
+version: "1.0"
+date-released: "2026-12-06"
+license: MIT
+keywords:
+  - physics-informed neural networks
+  - PINN
+  - calculus education
+  - differential equations
